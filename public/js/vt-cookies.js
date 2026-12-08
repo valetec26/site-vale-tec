@@ -18,7 +18,9 @@
 (function () {
   'use strict';
 
-  var PIXEL_ID = '1772239897179447';                 // <- ID do Pixel da Meta (Gerenciador de Eventos). Ex.: '123456789012345'
+  // 07/12/2026: era '1772239897179447', um pixel que a conta de anúncios não usa (os anúncios não viam nenhum evento).
+  // Agora é o pixel "annymus" da conta de anúncios 687721193306455.
+  var PIXEL_ID = '2386337482113710';                 // <- ID do Pixel da Meta (Gerenciador de Eventos). Ex.: '123456789012345'
 
   var CHAVE = 'vt_cookies';          // nome da gaveta no navegador onde a escolha fica guardada
   var VALIDADE_DIAS = 180;           // depois disso, perguntamos de novo
